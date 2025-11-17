@@ -1,0 +1,257 @@
+Practica tema 2
+
+INDEX.HTML
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tema 2</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    
+    <div id="Titulo" class="Titulo"><h1><u>Tema 2 Práctica</u></h1></div>
+
+
+    <div id="cuerpo" class="cuerpo">   
+
+        <div class="contenedor">
+
+            <h2><u>Fuente</u>: El País</h2>
+            <h2>Fecha: 1 de octubre de 2025</h2>
+            <h2>Resumen:</h2>
+            <p>El Gobierno español anuncia un endurecimiento de inspecciones de ciberseguridad sobre empresas de telecomunicaciones, enfocado en equipamientos 5G.</p>
+            <p>También se planea transponer la directiva europea NIS2 a finales de año.</p>
+            <h2>Relevancia profesional:</h2>
+            <ol>
+                <li>Las operadoras y proveedores de servicios deben cumplir requisitos más estrictos de seguridad.</li>
+                <li>Los administradores de redes deberán adoptar controles adicionales (monitorización, auditorías, protección de infraestructuras).</li>
+                <li>Los desarrolladores de software para telecom deberán anticipar requisitos de cumplimiento y estándares de seguridad de red.</li>
+            </ol>
+            <div id="enlace" class="enlace"><p><a href="https://elpais.com/economia/2025-10-01/el-gobierno-vigilara-la-ciberseguridad-de-las-telecos-en-plena-polemica-por-huawei.html"
+                target="_blank">Noticia oficial.</a></p> </div>
+        </div>
+
+        <div class="contenedor">
+
+            <h2><u>Fuente</u>: Digital.gob</h2>
+            <h2>Fecha: 6 de mayo de 2025</h2>
+            <h2>Resumen:</h2>
+            <p>El Gobierno aprueba una inversión de 1.157 millones de euros para fortalecer la ciberseguridad y defensa digital, adaptando planes nacionales a nuevas amenazas.</p>
+            <h2>Relevancia profesional:</h2>
+            <ol>
+            <li>Posible disponibilidad de fondos, subvenciones o proyectos públicos para mejora de infraestructura segura.</li>
+            <li>Incentivo para que empresas y administraciones públicas refuercen sus departamentos de seguridad.</li>
+            <li>Los administradores de sistemas podrían recibir recursos para comprar herramientas, servicios o consultoría de ciberseguridad.</li>
+            </ol>
+            <div id="enlace" class="enlace"><p><a href="https://digital.gob.es/comunicacion/notas-prensa/mtdfp/2025/05/2025-05-06_02"
+            target="_blank">Noticia oficial.</a></p></div>
+           
+        </div>
+        
+        
+    
+
+
+        <div class="contenedor">
+
+        <h2><u>Fuente</u>: AEPD</h2>
+        <h2>Fecha: 15 de julio de 2025</h2>
+        <h2>Resumen:</h2>
+        <p>Desde el 2 de agosto de 2025 entran en vigor partes de la normativa que permiten a la AEPD supervisar y sancionar ciertos sistemas de IA, como los sistemas de identificación biométrica remota en espacios públicos.</p>
+        <h2>Relevancia profesional:</h2>
+        <ol>
+        <li>Los desarrolladores de aplicaciones con IA deben revisar que sus sistemas no utilicen funciones prohibidas o vulnerables.</li>
+        <li>Los administradores de sistemas deben documentar y mantener trazabilidad de los datos usados en modelos de IA para auditorías.</li>
+        <li>Riesgo de sanciones por incumplimiento exige controles legales integrados en el proyecto.</li>
+         </ol>
+        
+    
+        <div id="enlace" class="enlace"><p><a href="https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/la-aepd-recuerda-que-ya-puede-actuar-ante-sistemas-de-ia?"
+        target="_blank">Noticia oficial.</a></p> 
+
+        </div>
+
+         </div>
+
+
+         <div class="contenedor">
+    <h2><u>Fuente</u>: El País</h2>
+    <h2>Fecha: 1 de mayo de 2025</h2>
+    <h2>Resumen:</h2>
+    <p>En 2024 la Generalitat de Cataluña sufrió ~6.900 millones de intentos de ciberataques dirigidos a entidades públicas (universidades, hospitales, municipios). Aproximadamente la mitad fueron daños potenciales.</p>
+    <h2>Relevancia profesional:</h2>
+    <ol>
+        <li>Subraya el volumen masivo de amenazas dirigidas a entidades públicas locales.</li>
+        <li>Los administradores municipales/regionales deben reforzar defensas (firewalls, monitoreo, detección).</li>
+        <li>Los desarrolladores de sistemas públicos deben aplicar fuertes controles de seguridad desde el diseño.</li>
+    </ol>
+     <div id="enlace" class="enlace"><p><a href="https://elpais.com/espana/catalunya/2025-05-01/la-generalitat-combatio-6900-millones-de-ciberataques-en-2024-la-mitad-daninos.html"
+        target="_blank">Noticia oficial.</a></p> 
+        </div>
+
+        </div>
+    <div class="contenedor">
+    <h2><u>Fuente</u>: El Independiente</h2>
+    <h2>Fecha: 2 de octubre de 2025</h2>
+    <h2>Resumen:</h2>
+    <p>Una experta afirma que, pese a avances presupuestarios y estructurales, España sigue expuesta a ciberataques significativos. Se citan marcos normativos (ENS, RD 311/2022) y planes de inversión recientes en defensa digital.</p>
+    <h2>Relevancia profesional:</h2>
+    <ol>
+        <li>Incluso con mejoras hay vulnerabilidades que cubrir.</li>
+        <li>Los administradores deben mantenerse alerta y actualizar sistemas constantemente.</li>
+        <li>Los desarrolladores deben seguir buenas prácticas de seguridad incluso en entornos estables.</li>
+    </ol>
+     <div id="enlace" class="enlace"><p><a href="https://www.elindependiente.com/futuro/inteligencia-artificial/2025/10/02/isabel-gonzalez-ey-espana-esta-mejor-preparada-que-hace-tres-o-cuatro-anos-para-un-gran-ciberataque-pero-no-es-inmune/"
+        target="_blank">Noticia oficial.</a></p> </div>
+</div>
+     <div id="Titulo" class="Titulo">
+    <h1><u>Ofertas de Empleo</u></h1>
+</div>
+
+ <div class="contenedor">
+
+    <h2><u>Portal</u>: Tecnoempleo</h2>
+    <h2>Fecha: 14 de octubre de 2025</h2>
+    <h2>Empresa: Serem</h2>
+    <h2>Descripción del puesto:</h2>
+    <p>Desarrollador/a Full-Stack para mantenimiento y mejora de aplicaciones web en entorno Java y JavaScript.</p>
+    <h2>Salario anual bruto:</h2>
+    <p>No especificado.</p>
+    <h2>Funciones y conocimientos:</h2>
+    <ol>
+        <li>Java, Spring, JavaScript, HTML y CSS.</li>
+        <li>Integración de APIs y desarrollo frontend-backend.</li>
+        <li>Trabajo en equipo y mantenimiento de código limpio.</li>
+    </ol>
+</div>
+ <div class="contenedor">
+    <h2><u>Portal</u>: Tecnoempleo</h2>
+    <h2>Fecha: 13 de octubre de 2025</h2>
+    <h2>Empresa: CMV Consultores</h2>
+    <h2>Descripción del puesto:</h2>
+    <p>Desarrollador Java para proyecto estable en modalidad híbrida en Madrid.</p>
+    <h2>Salario anual bruto:</h2>
+    <p>18.000 € - 21.000 €.</p>
+    <h2>Funciones y conocimientos:</h2>
+    <ol>
+        <li>Desarrollo con Java y Spring Framework.</li>
+        <li>Corrección de incidencias y mantenimiento evolutivo.</li>
+        <li>Trabajo en equipo con metodologías ágiles.</li>
+    </ol>
+</div>
+    <div class="contenedor">
+
+    <h2><u>Portal</u>: Tecnoempleo</h2>
+    <h2>Fecha: 9 de octubre de 2025</h2>
+    <h2>Empresa: PANEL Sistemas Informáticos</h2>
+    <h2>Descripción del puesto:</h2>
+    <p>Desarrollador .NET orientado a aplicaciones del sector financiero.</p>
+    <h2>Salario anual bruto:</h2>
+    <p>No especificado.</p>
+    <h2>Funciones y conocimientos:</h2>
+    <ol>
+        <li>.NET / C#, SQL Server y Git.</li>
+        <li>Desarrollo, integración y pruebas de aplicaciones.</li>
+        <li>Conocimiento del sector financiero o bancario.</li>
+    </ol>
+</div>
+ <div class="contenedor">
+
+    <h2><u>Portal</u>: InfoJobs</h2>
+    <h2>Fecha: 10 de octubre de 2025</h2>
+    <h2>Empresa: Grupo Tecopy</h2>
+    <h2>Descripción del puesto:</h2>
+    <p>Administrador de sistemas con experiencia en entornos DevOps y automatización de despliegues.</p>
+    <h2>Salario anual bruto:</h2>
+    <p>No especificado.</p>
+    <h2>Funciones y conocimientos:</h2>
+    <ol>
+        <li>Administración de sistemas y servidores.</li>
+        <li>Automatización (CI/CD, scripting Bash o Python).</li>
+        <li>Supervisión de infraestructuras y seguridad.</li>
+    </ol>
+</div>
+
+ <div class="contenedor">
+    <h2><u>Portal</u>: InfoJobs</h2>
+    <h2>Fecha: 8 de octubre de 2025</h2>
+    <h2>Empresa: MR Informática</h2>
+    <h2>Descripción del puesto:</h2>
+    <p>Administrador de sistemas Linux especializado en RedHat, mantenimiento y soporte de servidores.</p>
+    <h2>Salario anual bruto:</h2>
+    <p>Más de 30.000 €.</p>
+    <h2>Funciones y conocimientos:</h2>
+    <ol>
+        <li>Administración de sistemas Linux / RedHat.</li>
+        <li>Gestión de backups, seguridad y redes.</li>
+        <li>Resolución de incidencias y optimización de rendimiento.</li>
+    </ol>
+</div>
+
+
+
+</body>
+</html>
+
+
+STYLE.CSS
+
+.Titulo {
+    background-color: rgb(106, 192, 241);
+    height: 100px;
+    color: rgb(0, 0, 0);
+    border-radius: 10px;
+    margin: 10px;
+    padding: 21px;
+    display: flex;              
+    justify-content: center;    
+    align-items: center;        
+    text-align: center;        
+}
+body{
+    background-color: rgb(230, 230, 230);
+}
+
+.cuerpo{
+
+color: rgb(0, 0, 0);
+
+}
+
+.contenedor{
+
+    background-color: rgb(140, 204, 241);
+    margin: 10px;
+    padding: 21px;
+    border-radius: 10px;
+
+}
+
+.contenedor{
+
+    background-color:rgb(140, 204, 241);
+    margin: 10px;
+    padding: 21px;
+    border-radius: 10px;
+
+}
+
+.enlace{
+
+    background-color:rgb(189, 210, 228);
+    width: 10%;
+    padding: 0.1px;
+    border-radius: 20px;
+    text-align: center;
+
+
+}
+
+.enlace:hover{
+
+    background-color: rgb(102, 102, 102);
+}
